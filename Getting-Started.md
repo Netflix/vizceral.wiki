@@ -111,3 +111,7 @@ However, if you want to start from scratch...
     $ git clone git@github.com:Netflix/vizceral.git
     $ cd vizceral
     $ npm run build
+
+## Advanced
+
+For more advanced usage, check [[How to Use]].

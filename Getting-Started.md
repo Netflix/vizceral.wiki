@@ -5,6 +5,7 @@
    1. [Example](#example)
    1. [From Scratch](#from-scratch)
 1. [Building](#building)
+1. [Advanced](#advanced)
 
 
 ## Hello World!

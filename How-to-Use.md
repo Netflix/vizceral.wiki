@@ -97,11 +97,11 @@ Notices will display in the UI, but to support a popup to show the list of notic
 
 #### Filters
 
-Check the [Filters](https://github.com/Netflix/Vizceral/wiki/Configuration#filters) section of [Configuration] for more information on how to configure and update the filters.
+Check the [Filters](https://github.com/Netflix/Vizceral/wiki/Configuration#filters) section of [[Configuration]] for more information on how to configure and update the filters.
 
 #### Definitions
 
-Check the [Definitions](https://github.com/Netflix/Vizceral/wiki/Configuration#definitions-for-data-to-display) section of [Configuration].
+Check the [Definitions](https://github.com/Netflix/Vizceral/wiki/Configuration#definitions-for-data-to-display) section of [[Configuration]].
 
 #### API
 

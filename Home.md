@@ -18,7 +18,8 @@ Vizceral arose out of the need to be able to understand the state of Netflix's c
 
 ## How do I use Vizceral?
 
-Check [[How to Use]].
+For a quick setup, check [[Getting Started]].
+For more advanced usage, check [[How to Use]].
 
 ## How does Vizceral work?
 

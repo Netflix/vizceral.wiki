@@ -6,7 +6,7 @@
       1. [Donut Graph](#donut-graph)
       1. [Arc Graph](#arc-graph)
 1. [Notices](#notices)
-1. [Filters][#filters]
+1. [Filters](#filters)
 
 ## Styling
 

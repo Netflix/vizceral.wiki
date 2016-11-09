@@ -30,6 +30,8 @@ An example data format to be supplied to `updatedData`.  More details about spec
   nodes: [
     {
       renderer: 'region',
+      layout: 'ltrTree',
+      // OPTIONAL Override the default layout used for the renderer.
       name: 'us-west-2',
       // Unix timestamp. Only checked at this level of nodes. Last time the data was updated (Needed because the client could be passed stale data when loaded)
       updated: 1462471847,

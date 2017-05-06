@@ -26,6 +26,8 @@ An example data format to be supplied to `updatedData`.  More details about spec
   name: 'edge',
   // OPTIONAL: The maximum volume seen recently to relatively measure particle density. This 'global' maxVolume is optional because it can be calculated by using all of the required sub-node maxVolumes.
   maxVolume: 100000,
+  // OPTIONAL: The name of the entry node to the global graph. If omitted, will assume an 'INTERNET' node
+  entryNode: 'INTERNET',
   // list of nodes for this graph
   nodes: [
     {

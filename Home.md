@@ -38,4 +38,5 @@ As far as the metrics themselves are concerned, since we are dealing with metric
 * Other Vizceral Repositories
   * [vizceral-react](https://github.com/netflix/vizceral-react) - A React wrapper around the vizceral component to make integrating into React-based apps easier
   * [vizceral-component](https://github.com/netflix/vizceral-component) - A Web Component wrapper around the vizceral component to make integrating easier
+  * [vizceral-vue](https://github.com/manico/vizceral-vue) - A Vue wrapper around the vizceral component to make integrating easier (by @manico)
   * [vizceral-example](https://github.com/netflix/vizceral-example) - An example app using vizceral-react and sample data showcasing some features
